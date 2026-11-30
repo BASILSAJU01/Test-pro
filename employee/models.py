@@ -12,6 +12,7 @@ class Department(models.Model):
 
 
 class Employee(models.Model):
+
     name = models.CharField(max_length=100)
 
     email = models.EmailField(unique=True)
@@ -32,7 +33,8 @@ class Employee(models.Model):
 
     updated_at = models.DateTimeField(auto_now=True)
 
+
+
     def __str__(self):
 
         return self.name
-        
